@@ -1,0 +1,6 @@
+{
+  "name": "ClinixOS Pro — Offline Medical Practice Software (Algeria)",
+  "description": "100% offline medical practice management software for private doctors in Algeria. Patient records, A5 prescriptions, waiting room and checkout with lifetime license.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
